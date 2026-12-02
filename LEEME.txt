@@ -1,0 +1,9 @@
+SCM · Graduación de 6.º de Primaria 2026
+
+Para publicar: subir el CONTENIDO de esta carpeta (index.html, invitacion.html y assets/) a la raíz del hosting. No subir solo los HTML.
+
+Fotografías: 26 fotos NUEVAS DSC... de Drive, convertidas a WebP y almacenadas localmente en assets/fotos/. Ya no quedan las 28 fotografías antiguas.
+Lista: conserva los 28 nombres de graduados confirmados anteriormente; NO se asigna una foto a un nombre porque las fotos nuevas no tienen nombres de estudiantes.
+Audio y escudo se distribuyen como archivos locales.
+Pantalla completa: tocar el control “Pantalla completa”; por seguridad los navegadores requieren interacción. Safari para iPhone no admite pantalla completa de documentos HTML: usar Compartir > Añadir a pantalla de inicio.
+Si reemplazas una web anterior, elimina los archivos antiguos del servidor y vacía la caché del navegador para no ver fotos anteriores.
